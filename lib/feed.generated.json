@@ -1,0 +1,923 @@
+{
+  "syncedAt": "2026-06-16T14:58:43.274Z",
+  "syncedBaseline": "now",
+  "builders": [
+    {
+      "id": "haard",
+      "posts7d": 4,
+      "totalLikes": 24,
+      "totalReposts": 0,
+      "lastPostISO": "2026-06-14T21:22:29.000Z",
+      "momentum": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "dishita",
+      "posts7d": 0,
+      "totalLikes": 56,
+      "totalReposts": 2,
+      "lastPostISO": "2026-05-23T07:03:32.000Z",
+      "momentum": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "aashwin",
+      "posts7d": 10,
+      "totalLikes": 36,
+      "totalReposts": 1,
+      "lastPostISO": "2026-06-14T05:50:03.000Z",
+      "momentum": [
+        1,
+        1,
+        2,
+        4,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "karthik",
+      "posts7d": 5,
+      "totalLikes": 66,
+      "totalReposts": 4,
+      "lastPostISO": "2026-06-16T11:23:38.000Z",
+      "momentum": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        2
+      ]
+    },
+    {
+      "id": "harshal",
+      "posts7d": 5,
+      "totalLikes": 159,
+      "totalReposts": 20,
+      "lastPostISO": "2026-06-15T09:51:06.000Z",
+      "momentum": [
+        0,
+        2,
+        0,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "yug",
+      "posts7d": 3,
+      "totalLikes": 7,
+      "totalReposts": 1,
+      "lastPostISO": "2026-06-14T07:17:49.000Z",
+      "momentum": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "rudra",
+      "posts7d": 2,
+      "totalLikes": 215,
+      "totalReposts": 7,
+      "lastPostISO": "2026-06-15T22:50:17.000Z",
+      "momentum": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "tanish",
+      "posts7d": 5,
+      "totalLikes": 699,
+      "totalReposts": 66,
+      "lastPostISO": "2026-06-12T15:32:37.000Z",
+      "momentum": [
+        2,
+        1,
+        0,
+        2,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "abrar",
+      "posts7d": 0,
+      "totalLikes": 5,
+      "totalReposts": 0,
+      "lastPostISO": "2026-03-27T07:02:26.000Z",
+      "momentum": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "kunal",
+      "posts7d": 0,
+      "totalLikes": 2,
+      "totalReposts": 0,
+      "lastPostISO": "2025-12-23T06:48:50.000Z",
+      "momentum": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "aarjan",
+      "posts7d": 4,
+      "totalLikes": 175,
+      "totalReposts": 1,
+      "lastPostISO": "2026-06-14T11:37:42.000Z",
+      "momentum": [
+        1,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "het",
+      "posts7d": 10,
+      "totalLikes": 372,
+      "totalReposts": 23,
+      "lastPostISO": "2026-06-16T11:30:00.000Z",
+      "momentum": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "pranav",
+      "posts7d": 0,
+      "totalLikes": 19,
+      "totalReposts": 0,
+      "lastPostISO": "2026-05-30T00:28:25.000Z",
+      "momentum": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "tweets": [
+    {
+      "id": "2066845745505042462",
+      "builderId": "het",
+      "text": "Breaking: India will temporarily block Telegram until 22 June for the NEET re-exam, and Telegram has also been directed to disable message editing in India until 30 June to prevent fake \"paper leak\" screenshots from being created after the exam.\nThe government says organised cheating rackets were using Telegram to scam students, sell fake question papers and later edit old messages to make it look like they had leaked the paper before the exam.\nWhich is fair.\nBut it's also fascinating that we've somehow reached the conclusion that the internet currently has exactly one app capable of sharing PDFs, forwarding files, creating groups or spreading misinformation.\nDiscord is probably reading the notification.\nWhatsApp is pretending to be offline.\nSignal has suddenly become very quiet.\nGoogle Drive is hoping nobody remembers it exists.\nEmail has survived for over 50 years and is just sitting there watching history repeat itself.\nBlocking a platform may reduce abuse on that platform.\nIt has never been the thing that stops people determined to move somewhere else.\nThe scammers migrate. The internet doesn't.",
+      "createdISO": "2026-06-16T11:30:00.000Z",
+      "baseline": "3h",
+      "likes": 19,
+      "reposts": 0,
+      "replies": 4,
+      "url": "https://x.com/hetmehtaa/status/2066845745505042462"
+    },
+    {
+      "id": "2066844143473840533",
+      "builderId": "karthik",
+      "text": "Founders listen ⚠️,\nif it's not documented it never happed, and do it at speed.\nEspecially if you are creating a product, idea, or anything etc coz patent and all takes time!\nIt all started hard to manage 6,000+ contacts manually, to manage relationships but it grew next level to building alternative to nueralink. ( maybe or soon Down the line 5 years, starting with ai powered camers and microphones for enterprises )\nWe are building @wearsynapse from last 8 months, it has taken many shapes and turns, grew bigger day by day. A startup said we are doing same as them which, funny who i highly respect was the foundation for this couple of months back before the latest one existed couple of weeks back, just because of more money with other startup, honestly I never thought they were my competitors and I am in complete other league of my own.\nLeaving couple of details as digital footprint today on x\n-\n- we are building primarily for enterprises and governments\n- it's been 8 months working on this, 4 months full time since ns at Malaysia.\n- the present and future is ai wearables, for different reasons.\n- got 3Lakh Units LOI, each costs 49$-75$ , received token amount for each order and customers are our seed investors with working capital.\n- initial prototype with omi dev kit, thanks for ambassador kit team.\n- starting with pendant, spectacles, and bone conduction over the ear headphones with camera highly taken inspiration from shockz, nothingband zillion other by tearing down and studying, even bought myself rayban meta to research, by entire month runway on it.\nI don't need to answer any of these, but to the people who read and said few things about synapse, I honestly want you guys to copy us, grow big and be happy 😊\nThanks for the validation that wasn't required, that helping in accelerating everything towards bringing product out soon.\nand also it's reminder for me and you,\nKeep the time least as possible between idea and execution, which is the biggest mistakes I made.\nHappy building ❤️",
+      "createdISO": "2026-06-16T11:23:38.000Z",
+      "baseline": "4h",
+      "likes": 12,
+      "reposts": 1,
+      "replies": 1,
+      "url": "https://x.com/KarthikNagpuri/status/2066844143473840533"
+    },
+    {
+      "id": "2066834443537645672",
+      "builderId": "het",
+      "text": "Indian Government: \"We've blocked Telegram to protect the NEET exam.\"\nThe Internet:\n\"So the problem was... Telegram?\"\n\"Not the people selling fake papers?\"\n\"Not the organised scam networks?\"\n\"Not the thousands of mule bank accounts?\"\n\"Not the hundreds of disposable SIM cards?\"\n\"Not the fake payment gateways?\"\n\"Not the people exploiting students' panic?\"\nTelegram gets blocked.\nDiscord: still exists.\nWhatsApp: still exists.\nSignal: still exists.\nSlack: still exists.\nEmail: still exists.\nGoogle Drive: still exists.\nDropbox: still exists.\nOneDrive: still exists.\niMessage: still exists.\nBluetooth: still exists.\nAirDrop: still exists.\nThe web: still exists.\nScammers: \"See you tomorrow.\"\nMeanwhile, millions of legitimate users who use Telegram for college groups, open-source communities, cybersecurity research, developers, startups, education, news, and businesses are wondering what they did wrong.\nThe platform changes.\nThe abuse doesn't.",
+      "createdISO": "2026-06-16T10:45:05.000Z",
+      "baseline": "4h",
+      "likes": 46,
+      "reposts": 9,
+      "replies": 4,
+      "url": "https://x.com/hetmehtaa/status/2066834443537645672"
+    },
+    {
+      "id": "2066833731219054999",
+      "builderId": "het",
+      "text": "\"We fixed paper leaks.\"\n\"How?\"\n\"Blocked Telegram.\"\nVPN: exists\nEvery other messaging platform: also exists",
+      "createdISO": "2026-06-16T10:42:16.000Z",
+      "baseline": "4h",
+      "likes": 42,
+      "reposts": 2,
+      "replies": 3,
+      "url": "https://x.com/hetmehtaa/status/2066833731219054999"
+    },
+    {
+      "id": "2066654555539181635",
+      "builderId": "rudra",
+      "text": "Did you know that we have a native macOS command called “say” that can convert your terminal output into speech?\n Just try : say \"hello\"",
+      "createdISO": "2026-06-15T22:50:17.000Z",
+      "baseline": "16h",
+      "likes": 3,
+      "reposts": 0,
+      "replies": 0,
+      "url": "https://x.com/0xrudrapratap/status/2066654555539181635"
+    },
+    {
+      "id": "2066601073721409568",
+      "builderId": "karthik",
+      "text": "Day 38/100 - Road to 200 VC's rejections\nBuilt fun project in 3hrs, ~ sudoor\n( Don't babysit your terminal again)\nIf you are a CLI fanboy for using agents, claude, openai cli, cursor etc\nwill be live soon, wish some big company copy this so I can focus on @wearsynapse 100% in future.\n- Got into final round of @thefoundingco_\n- spoke with my 3rd to be co founder from Delhi, woman, founder built and scaled health tech startup to 4000 doctors, yet to finalize this Sunday and onboarding her.\n- start supporting part of yours, your friends more than Strangers do.\n- spent full day in dev mode, spoke with team on vision and plan.\nYep, let people judge you, you start creating. momentum is the key!",
+      "createdISO": "2026-06-15T19:17:46.000Z",
+      "baseline": "20h",
+      "likes": 10,
+      "reposts": 0,
+      "replies": 1,
+      "url": "https://x.com/KarthikNagpuri/status/2066601073721409568"
+    },
+    {
+      "id": "2066573510093475957",
+      "builderId": "het",
+      "text": "Who writes code in 2026 without using AI?",
+      "createdISO": "2026-06-15T17:28:14.000Z",
+      "baseline": "22h",
+      "likes": 10,
+      "reposts": 0,
+      "replies": 2,
+      "url": "https://x.com/hetmehtaa/status/2066573510093475957"
+    },
+    {
+      "id": "2066537969373086123",
+      "builderId": "het",
+      "text": "someone connected a normal console cable to an APC UPS\nnormal cable\nnormal admin task\nnormal friday\nthen the entire rack lost power\nturns out APC needed a proprietary pinout\none cable\none rack\nmultiple production servers\nall down instantly\nthis is why infrastructure people trust nothing\nnot even copper",
+      "createdISO": "2026-06-15T15:07:00.000Z",
+      "baseline": "24h",
+      "likes": 6,
+      "reposts": 0,
+      "replies": 0,
+      "url": "https://x.com/hetmehtaa/status/2066537969373086123"
+    },
+    {
+      "id": "2066527171724939421",
+      "builderId": "rudra",
+      "text": "New chapter: i'm at @CertiK now.\nBeen in this space long enough to know which teams actually move the needle. this is one of them.\nCame for one project — can't say what it is yet. but it's the thing i've wanted to build for years, and there's no team i'd rather build it with.\nYou'll see soon. keep an eye on @CertiK",
+      "createdISO": "2026-06-15T14:24:06.000Z",
+      "baseline": "1d",
+      "likes": 169,
+      "reposts": 3,
+      "replies": 65,
+      "url": "https://x.com/0xrudrapratap/status/2066527171724939421"
+    },
+    {
+      "id": "2066501717953556853",
+      "builderId": "karthik",
+      "text": "hate it or like it!\nLet me say this out loud in this capitalistic world.\n you only have choices when you have money >>>\neven worst if you are a Man.",
+      "createdISO": "2026-06-15T12:42:57.000Z",
+      "baseline": "1d",
+      "likes": 12,
+      "reposts": 1,
+      "replies": 0,
+      "url": "https://x.com/KarthikNagpuri/status/2066501717953556853"
+    },
+    {
+      "id": "2066465859053469921",
+      "builderId": "het",
+      "text": "To all the unemployed security people, how are u guys earning?",
+      "createdISO": "2026-06-15T10:20:28.000Z",
+      "baseline": "1d",
+      "likes": 69,
+      "reposts": 1,
+      "replies": 22,
+      "url": "https://x.com/hetmehtaa/status/2066465859053469921"
+    },
+    {
+      "id": "2066458470149218560",
+      "builderId": "harshal",
+      "text": "i tried the aurora optimizer with the hrm architecture, and it performed 10x better compared to the transformer. 👇\nI guess that in the future, if someone trains hrm architecture, aurora should be the optimizer of choice. the reason is simple aurora relaxes the row-norm target to a value compatible with orthogonality, keeping every neuron alive while preserving the polar step coz, hrm has more reusable blocks .\n@wcwilliamchen",
+      "createdISO": "2026-06-15T09:51:06.000Z",
+      "baseline": "1d",
+      "likes": 3,
+      "reposts": 1,
+      "replies": 0,
+      "url": "https://x.com/HarshalsinghCN/status/2066458470149218560"
+    },
+    {
+      "id": "2066449153706819791",
+      "builderId": "het",
+      "text": "How's Opus 4.9 performing for you guys?",
+      "createdISO": "2026-06-15T09:14:05.000Z",
+      "baseline": "1d",
+      "likes": 7,
+      "reposts": 0,
+      "replies": 4,
+      "url": "https://x.com/hetmehtaa/status/2066449153706819791"
+    },
+    {
+      "id": "2066422918750556495",
+      "builderId": "karthik",
+      "text": "having friends with great obsession, super ambitions and forward vision around is a true blessing 🖖\nft. @innercircle_so >>>\nhearty congratualtions to all private efforts,\nchallenges you've been through bro, and team behind +1\nkudos to the persistance and grit.\nLooking forward, excited and highly curious to learn more.",
+      "createdISO": "2026-06-15T07:29:50.000Z",
+      "baseline": "1d",
+      "likes": 13,
+      "reposts": 1,
+      "replies": 1,
+      "url": "https://x.com/KarthikNagpuri/status/2066422918750556495"
+    },
+    {
+      "id": "2066371368669839683",
+      "builderId": "het",
+      "text": "company passed audit\nall screenshots showed:\nMFA enabled\nlogs enabled\nencryption enabled\nfirewall enabled\nlooked clean\nthen i zoomed into the browser bookmarks\n“prod root creds”\n“old admin panel”\n“DB backup open link”\n“disable WAF quickly”\ncompliance passed\nthe screenshot failed the company",
+      "createdISO": "2026-06-15T04:05:00.000Z",
+      "baseline": "1d",
+      "likes": 7,
+      "reposts": 0,
+      "replies": 0,
+      "url": "https://x.com/hetmehtaa/status/2066371368669839683"
+    },
+    {
+      "id": "2066270074835739074",
+      "builderId": "haard",
+      "text": "LESSSSGETTITTT",
+      "createdISO": "2026-06-14T21:22:29.000Z",
+      "baseline": "2d",
+      "likes": 2,
+      "reposts": 0,
+      "replies": 0,
+      "url": "https://x.com/solanki_haard/status/2066270074835739074"
+    },
+    {
+      "id": "2066209374037758085",
+      "builderId": "karthik",
+      "text": "Day 37*/100 - Road to 200 VC Rejections\n- Wrapped EF Fall Hack 26\n5000 applied, 60 got selected (1.2%)\nawaiting for final results.\nThank you Team EF, Insanely Crazy pull. @join_ef",
+      "createdISO": "2026-06-14T17:21:17.000Z",
+      "baseline": "2d",
+      "likes": 19,
+      "reposts": 1,
+      "replies": 2,
+      "url": "https://x.com/KarthikNagpuri/status/2066209374037758085"
+    },
+    {
+      "id": "2066188664473014572",
+      "builderId": "het",
+      "text": "ran a red team\nEDR detected mimikatz\nblocked powershell\nflagged encoded commands\ncaught my payload\nbeautiful setup\nso i used the helpdesk portal\nasked for a password reset\ngot domain admin in 11 minutes\nSOC dashboard stayed green\nbut one gave a thought on social engineering",
+      "createdISO": "2026-06-14T15:59:00.000Z",
+      "baseline": "2d",
+      "likes": 155,
+      "reposts": 11,
+      "replies": 5,
+      "url": "https://x.com/hetmehtaa/status/2066188664473014572"
+    },
+    {
+      "id": "2066157462193950890",
+      "builderId": "het",
+      "text": "Developer noticed a package update.\nVersion 2.4.7 → 2.4.8\nChangelog:\n\"Minor fixes.\"\nHe updated it.\nThe package had 40 million weekly downloads, so it must be safe.\nThree weeks later the company hired an incident response firm.\nThe changelog wasn't lying.\nThe attacker's malware had only minor fixes too.",
+      "createdISO": "2026-06-14T13:55:00.000Z",
+      "baseline": "2d",
+      "likes": 11,
+      "reposts": 0,
+      "replies": 1,
+      "url": "https://x.com/hetmehtaa/status/2066157462193950890"
+    },
+    {
+      "id": "2066122908267950201",
+      "builderId": "aarjan",
+      "text": "the best fucking hacker house lfgg",
+      "createdISO": "2026-06-14T11:37:42.000Z",
+      "baseline": "2d",
+      "likes": 11,
+      "reposts": 0,
+      "replies": 1,
+      "url": "https://x.com/ArjanChaudharyy/status/2066122908267950201"
+    },
+    {
+      "id": "2066119892026396892",
+      "builderId": "harshal",
+      "text": "If India can remove Ladli-Bahin Yojana-type schemes and stop pensions for politicians may we could fund the frontier research.\nI guess everyone knows that the U.S. government put export restrictions on Fable 5 for non-U.S. citizens. This has affected many Anthropic employees, including people who contributed to Fable 5. I honestly don't know how these restrictions will be enforced.\nIt's simply common sense that Opus 4.8 is the last truly intelligent model ordinary citizens will have access to. it's only a matter of time before the U.S. government treats Anthropic as a strategic national asset and brings it under greater national control.\nIndia has a long history of missing major technological opportunities. We missed the internet era and have often preferred renting rather than owning critical digital infrastructure.\nOf course, building frontier models is extremely difficult, but accepting defeat before trying should not be the way.\nI'm not here to complain. I simply want to outline a few things that I believe India should focus on right now.\nFirst, why does AI matter for us?\nIndia has unique advantages because of its population and developer base. No matter whether China or the U.S. wins, they will depend on India's consumer market. With a population of 1.3 billion, India cannot be ignored.\nWhoever controls AI will control the world. AI could enable cyber attacks, accelerate scientific progress, create super militaries, and shape global rules. I believe this should be treated as a national security issue, even more important than many traditional threats.\nWe simply cannot afford to lose.\nThis is not just about India. It is about humanity as a whole and India's contribution to the future of humanity.\nThe government may not know how to run AI research, but it should subsidize the people who are already doing it.\n  • I think the government should allocate a major percentage of GDP\n  • India should invest in world-class synthetic data pipelines, model training, and research into better architectures, chips.\n  • *Smaller architectures like HRM can sometimes outperform models many times larger. We should utilize such approaches in deployments through public-private cooperation.\nwe should start with focusing on narrow tasks. A food delivery company does not need an LLM with coding abilities or advanced mathematical reasoning. Using novel architectures, synthetic data generation, and optimization, we can build specialized models that outperform frontier models in specific domains while operating at a fraction of the inference cost. goal is to remove the frontier dependency\nThe decisions we make over the next five years will shape India's future. If we miss this opportunity, we may never get another chance like this.\nAlso India should cooperate with the rest of the world in building frontier models.Once someone achieves AGI, the timeline from AGI to ASI could be very short, and no country will willingly hand over that power to others.",
+      "createdISO": "2026-06-14T11:25:43.000Z",
+      "baseline": "2d",
+      "likes": 2,
+      "reposts": 0,
+      "replies": 1,
+      "url": "https://x.com/HarshalsinghCN/status/2066119892026396892"
+    },
+    {
+      "id": "2066100890847912381",
+      "builderId": "aarjan",
+      "text": "btw luma :",
+      "createdISO": "2026-06-14T10:10:13.000Z",
+      "baseline": "2d",
+      "likes": 4,
+      "reposts": 0,
+      "replies": 0,
+      "url": "https://x.com/ArjanChaudharyy/status/2066100890847912381"
+    },
+    {
+      "id": "2066095118965493873",
+      "builderId": "haard",
+      "text": "the next 30 days will change everything.\nblr.\nbuilding .\nlocked in @inventnoveltyHQ",
+      "createdISO": "2026-06-14T09:47:17.000Z",
+      "baseline": "2d",
+      "likes": 18,
+      "reposts": 0,
+      "replies": 7,
+      "url": "https://x.com/solanki_haard/status/2066095118965493873"
+    },
+    {
+      "id": "2066057505533530511",
+      "builderId": "yug",
+      "text": "they over hyped it and paying for that, in terms of generic engineering it's just 1 point about gpt 5.5 xhigh",
+      "createdISO": "2026-06-14T07:17:49.000Z",
+      "baseline": "2d",
+      "likes": 2,
+      "reposts": 0,
+      "replies": 0,
+      "url": "https://x.com/syuggupta/status/2066057505533530511"
+    },
+    {
+      "id": "2066035420476198979",
+      "builderId": "aashwin",
+      "text": "Barter System - Just the way god intended\nF*CK MONEY, Barter.\nWe made a place where you can barter for ANY desires and give anything you want.\nReached 100 users in 1 Hour. Now going to 1000.\nGo ahead and make your wildest barters!",
+      "createdISO": "2026-06-14T05:50:03.000Z",
+      "baseline": "2d",
+      "likes": 7,
+      "reposts": 1,
+      "replies": 1,
+      "url": "https://x.com/aashwindev/status/2066035420476198979"
+    },
+    {
+      "id": "2066013251553624299",
+      "builderId": "aarjan",
+      "text": "hosting a chill founder's dinner tonight in kormangla, dm if you guys wanna join :)",
+      "createdISO": "2026-06-14T04:21:58.000Z",
+      "baseline": "2d",
+      "likes": 46,
+      "reposts": 0,
+      "replies": 12,
+      "url": "https://x.com/ArjanChaudharyy/status/2066013251553624299"
+    },
+    {
+      "id": "2065830612238516640",
+      "builderId": "aashwin",
+      "text": "What if you could trade anything for anything",
+      "createdISO": "2026-06-13T16:16:13.000Z",
+      "baseline": "3d",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "url": "https://x.com/aashwindev/status/2065830612238516640"
+    },
+    {
+      "id": "2065698645820006837",
+      "builderId": "harshal",
+      "text": "Manual gradient descent on all the functions of GPT-2.",
+      "createdISO": "2026-06-13T07:31:50.000Z",
+      "baseline": "3d",
+      "likes": 5,
+      "reposts": 0,
+      "replies": 0,
+      "url": "https://x.com/HarshalsinghCN/status/2065698645820006837"
+    }
+  ],
+  "activity": [
+    {
+      "id": "act-2066845745505042462",
+      "type": "post",
+      "builderId": "het",
+      "text": "Breaking: India will temporarily block Telegram until 22 June for the NEET re-exam, and Telegram has also been directed to disable messag…",
+      "createdISO": "2026-06-16T11:30:00.000Z",
+      "baseline": "3h",
+      "meta": "♥ 19",
+      "href": "https://x.com/hetmehtaa/status/2066845745505042462"
+    },
+    {
+      "id": "act-2066844143473840533",
+      "type": "ship",
+      "builderId": "karthik",
+      "text": "Founders listen ⚠️,\nif it's not documented it never happed, and do it at speed.\nEspecially if you are creating a product, idea, or anythi…",
+      "createdISO": "2026-06-16T11:23:38.000Z",
+      "baseline": "4h",
+      "meta": "♥ 12",
+      "href": "https://x.com/KarthikNagpuri/status/2066844143473840533"
+    },
+    {
+      "id": "act-2066834443537645672",
+      "type": "post",
+      "builderId": "het",
+      "text": "Indian Government: \"We've blocked Telegram to protect the NEET exam.\"\nThe Internet:\n\"So the problem was... Telegram?\"\n\"Not the people sel…",
+      "createdISO": "2026-06-16T10:45:05.000Z",
+      "baseline": "4h",
+      "meta": "♥ 46",
+      "href": "https://x.com/hetmehtaa/status/2066834443537645672"
+    },
+    {
+      "id": "act-2066833731219054999",
+      "type": "post",
+      "builderId": "het",
+      "text": "\"We fixed paper leaks.\"\n\"How?\"\n\"Blocked Telegram.\"\nVPN: exists\nEvery other messaging platform: also exists",
+      "createdISO": "2026-06-16T10:42:16.000Z",
+      "baseline": "4h",
+      "meta": "♥ 42",
+      "href": "https://x.com/hetmehtaa/status/2066833731219054999"
+    },
+    {
+      "id": "act-2066654555539181635",
+      "type": "post",
+      "builderId": "rudra",
+      "text": "Did you know that we have a native macOS command called “say” that can convert your terminal output into speech?\n Just try : say \"hello\"",
+      "createdISO": "2026-06-15T22:50:17.000Z",
+      "baseline": "16h",
+      "meta": "♥ 3",
+      "href": "https://x.com/0xrudrapratap/status/2066654555539181635"
+    },
+    {
+      "id": "act-2066601073721409568",
+      "type": "ship",
+      "builderId": "karthik",
+      "text": "Day 38/100 - Road to 200 VC's rejections\nBuilt fun project in 3hrs, ~ sudoor\n( Don't babysit your terminal again)\nIf you are a CLI fanboy…",
+      "createdISO": "2026-06-15T19:17:46.000Z",
+      "baseline": "20h",
+      "meta": "♥ 10",
+      "href": "https://x.com/KarthikNagpuri/status/2066601073721409568"
+    },
+    {
+      "id": "act-2066573510093475957",
+      "type": "post",
+      "builderId": "het",
+      "text": "Who writes code in 2026 without using AI?",
+      "createdISO": "2026-06-15T17:28:14.000Z",
+      "baseline": "22h",
+      "meta": "♥ 10",
+      "href": "https://x.com/hetmehtaa/status/2066573510093475957"
+    },
+    {
+      "id": "act-2066537969373086123",
+      "type": "post",
+      "builderId": "het",
+      "text": "someone connected a normal console cable to an APC UPS\nnormal cable\nnormal admin task\nnormal friday\nthen the entire rack lost power\nturns…",
+      "createdISO": "2026-06-15T15:07:00.000Z",
+      "baseline": "24h",
+      "meta": "♥ 6",
+      "href": "https://x.com/hetmehtaa/status/2066537969373086123"
+    },
+    {
+      "id": "act-2066527171724939421",
+      "type": "post",
+      "builderId": "rudra",
+      "text": "New chapter: i'm at @CertiK now.\nBeen in this space long enough to know which teams actually move the needle. this is one of them.\nCame f…",
+      "createdISO": "2026-06-15T14:24:06.000Z",
+      "baseline": "1d",
+      "meta": "♥ 169",
+      "href": "https://x.com/0xrudrapratap/status/2066527171724939421"
+    },
+    {
+      "id": "act-2066501717953556853",
+      "type": "post",
+      "builderId": "karthik",
+      "text": "hate it or like it!\nLet me say this out loud in this capitalistic world.\n you only have choices when you have money >>>\neven worst if you…",
+      "createdISO": "2026-06-15T12:42:57.000Z",
+      "baseline": "1d",
+      "meta": "♥ 12",
+      "href": "https://x.com/KarthikNagpuri/status/2066501717953556853"
+    },
+    {
+      "id": "act-2066465859053469921",
+      "type": "post",
+      "builderId": "het",
+      "text": "To all the unemployed security people, how are u guys earning?",
+      "createdISO": "2026-06-15T10:20:28.000Z",
+      "baseline": "1d",
+      "meta": "♥ 69",
+      "href": "https://x.com/hetmehtaa/status/2066465859053469921"
+    },
+    {
+      "id": "act-2066458470149218560",
+      "type": "post",
+      "builderId": "harshal",
+      "text": "i tried the aurora optimizer with the hrm architecture, and it performed 10x better compared to the transformer. 👇\nI guess that in the f…",
+      "createdISO": "2026-06-15T09:51:06.000Z",
+      "baseline": "1d",
+      "meta": "♥ 3",
+      "href": "https://x.com/HarshalsinghCN/status/2066458470149218560"
+    },
+    {
+      "id": "act-2066449153706819791",
+      "type": "post",
+      "builderId": "het",
+      "text": "How's Opus 4.9 performing for you guys?",
+      "createdISO": "2026-06-15T09:14:05.000Z",
+      "baseline": "1d",
+      "meta": "♥ 7",
+      "href": "https://x.com/hetmehtaa/status/2066449153706819791"
+    },
+    {
+      "id": "act-2066422918750556495",
+      "type": "post",
+      "builderId": "karthik",
+      "text": "having friends with great obsession, super ambitions and forward vision around is a true blessing 🖖\nft. @innercircle_so >>>\nhearty congr…",
+      "createdISO": "2026-06-15T07:29:50.000Z",
+      "baseline": "1d",
+      "meta": "♥ 13",
+      "href": "https://x.com/KarthikNagpuri/status/2066422918750556495"
+    },
+    {
+      "id": "act-2066371368669839683",
+      "type": "post",
+      "builderId": "het",
+      "text": "company passed audit\nall screenshots showed:\nMFA enabled\nlogs enabled\nencryption enabled\nfirewall enabled\nlooked clean\nthen i zoomed into…",
+      "createdISO": "2026-06-15T04:05:00.000Z",
+      "baseline": "1d",
+      "meta": "♥ 7",
+      "href": "https://x.com/hetmehtaa/status/2066371368669839683"
+    },
+    {
+      "id": "act-2066270074835739074",
+      "type": "post",
+      "builderId": "haard",
+      "text": "LESSSSGETTITTT",
+      "createdISO": "2026-06-14T21:22:29.000Z",
+      "baseline": "2d",
+      "meta": "♥ 2",
+      "href": "https://x.com/solanki_haard/status/2066270074835739074"
+    },
+    {
+      "id": "act-2066209374037758085",
+      "type": "post",
+      "builderId": "karthik",
+      "text": "Day 37*/100 - Road to 200 VC Rejections\n- Wrapped EF Fall Hack 26\n5000 applied, 60 got selected (1.2%)\nawaiting for final results.\nThank …",
+      "createdISO": "2026-06-14T17:21:17.000Z",
+      "baseline": "2d",
+      "meta": "♥ 19",
+      "href": "https://x.com/KarthikNagpuri/status/2066209374037758085"
+    },
+    {
+      "id": "act-2066188664473014572",
+      "type": "post",
+      "builderId": "het",
+      "text": "ran a red team\nEDR detected mimikatz\nblocked powershell\nflagged encoded commands\ncaught my payload\nbeautiful setup\nso i used the helpdesk…",
+      "createdISO": "2026-06-14T15:59:00.000Z",
+      "baseline": "2d",
+      "meta": "♥ 155",
+      "href": "https://x.com/hetmehtaa/status/2066188664473014572"
+    },
+    {
+      "id": "act-2066157462193950890",
+      "type": "post",
+      "builderId": "het",
+      "text": "Developer noticed a package update.\nVersion 2.4.7 → 2.4.8\nChangelog:\n\"Minor fixes.\"\nHe updated it.\nThe package had 40 million weekly down…",
+      "createdISO": "2026-06-14T13:55:00.000Z",
+      "baseline": "2d",
+      "meta": "♥ 11",
+      "href": "https://x.com/hetmehtaa/status/2066157462193950890"
+    },
+    {
+      "id": "act-2066122908267950201",
+      "type": "post",
+      "builderId": "aarjan",
+      "text": "the best fucking hacker house lfgg",
+      "createdISO": "2026-06-14T11:37:42.000Z",
+      "baseline": "2d",
+      "meta": "♥ 11",
+      "href": "https://x.com/ArjanChaudharyy/status/2066122908267950201"
+    },
+    {
+      "id": "act-2066119892026396892",
+      "type": "post",
+      "builderId": "harshal",
+      "text": "If India can remove Ladli-Bahin Yojana-type schemes and stop pensions for politicians may we could fund the frontier research.\nI guess ev…",
+      "createdISO": "2026-06-14T11:25:43.000Z",
+      "baseline": "2d",
+      "meta": "♥ 2",
+      "href": "https://x.com/HarshalsinghCN/status/2066119892026396892"
+    },
+    {
+      "id": "act-2066100890847912381",
+      "type": "post",
+      "builderId": "aarjan",
+      "text": "btw luma :",
+      "createdISO": "2026-06-14T10:10:13.000Z",
+      "baseline": "2d",
+      "meta": "♥ 4",
+      "href": "https://x.com/ArjanChaudharyy/status/2066100890847912381"
+    },
+    {
+      "id": "act-2066095118965493873",
+      "type": "post",
+      "builderId": "haard",
+      "text": "the next 30 days will change everything.\nblr.\nbuilding .\nlocked in @inventnoveltyHQ",
+      "createdISO": "2026-06-14T09:47:17.000Z",
+      "baseline": "2d",
+      "meta": "♥ 18",
+      "href": "https://x.com/solanki_haard/status/2066095118965493873"
+    },
+    {
+      "id": "act-2066057505533530511",
+      "type": "post",
+      "builderId": "yug",
+      "text": "they over hyped it and paying for that, in terms of generic engineering it's just 1 point about gpt 5.5 xhigh",
+      "createdISO": "2026-06-14T07:17:49.000Z",
+      "baseline": "2d",
+      "meta": "♥ 2",
+      "href": "https://x.com/syuggupta/status/2066057505533530511"
+    },
+    {
+      "id": "act-2066035420476198979",
+      "type": "ship",
+      "builderId": "aashwin",
+      "text": "Barter System - Just the way god intended\nF*CK MONEY, Barter.\nWe made a place where you can barter for ANY desires and give anything you …",
+      "createdISO": "2026-06-14T05:50:03.000Z",
+      "baseline": "2d",
+      "meta": "♥ 7",
+      "href": "https://x.com/aashwindev/status/2066035420476198979"
+    },
+    {
+      "id": "act-2066013251553624299",
+      "type": "post",
+      "builderId": "aarjan",
+      "text": "hosting a chill founder's dinner tonight in kormangla, dm if you guys wanna join :)",
+      "createdISO": "2026-06-14T04:21:58.000Z",
+      "baseline": "2d",
+      "meta": "♥ 46",
+      "href": "https://x.com/ArjanChaudharyy/status/2066013251553624299"
+    },
+    {
+      "id": "act-2065830612238516640",
+      "type": "post",
+      "builderId": "aashwin",
+      "text": "What if you could trade anything for anything",
+      "createdISO": "2026-06-13T16:16:13.000Z",
+      "baseline": "3d",
+      "href": "https://x.com/aashwindev/status/2065830612238516640"
+    },
+    {
+      "id": "act-2065698645820006837",
+      "type": "post",
+      "builderId": "harshal",
+      "text": "Manual gradient descent on all the functions of GPT-2.",
+      "createdISO": "2026-06-13T07:31:50.000Z",
+      "baseline": "3d",
+      "meta": "♥ 5",
+      "href": "https://x.com/HarshalsinghCN/status/2065698645820006837"
+    },
+    {
+      "id": "act-2065641040770683056",
+      "type": "post",
+      "builderId": "yug",
+      "text": "All hopes on Chinese Open source ai",
+      "createdISO": "2026-06-13T03:42:56.000Z",
+      "baseline": "3d",
+      "meta": "♥ 2",
+      "href": "https://x.com/syuggupta/status/2065641040770683056"
+    },
+    {
+      "id": "act-2065634178859942376",
+      "type": "post",
+      "builderId": "aashwin",
+      "text": "Fable will be missed",
+      "createdISO": "2026-06-13T03:15:40.000Z",
+      "baseline": "3d",
+      "href": "https://x.com/aashwindev/status/2065634178859942376"
+    },
+    {
+      "id": "act-2065633185107718218",
+      "type": "post",
+      "builderId": "aashwin",
+      "text": "so what are we thinking about this one boys",
+      "createdISO": "2026-06-13T03:11:43.000Z",
+      "baseline": "3d",
+      "meta": "♥ 3",
+      "href": "https://x.com/aashwindev/status/2065633185107718218"
+    },
+    {
+      "id": "act-2065507469619872249",
+      "type": "post",
+      "builderId": "aashwin",
+      "text": "Reminder that @elonmusk is worth more than the next 4 richest people combined",
+      "createdISO": "2026-06-12T18:52:10.000Z",
+      "baseline": "4d",
+      "meta": "♥ 3",
+      "href": "https://x.com/aashwindev/status/2065507469619872249"
+    },
+    {
+      "id": "act-2065506385731957162",
+      "type": "post",
+      "builderId": "aashwin",
+      "text": "Congratulations to the most epic builder and founder of all time\nWell deserved",
+      "createdISO": "2026-06-12T18:47:52.000Z",
+      "baseline": "4d",
+      "meta": "♥ 1",
+      "href": "https://x.com/aashwindev/status/2065506385731957162"
+    },
+    {
+      "id": "act-2065457207752417365",
+      "type": "fundraise",
+      "builderId": "tanish",
+      "text": "If you haven't recieved the SOP for cloning check comments 👇\nIt's free",
+      "createdISO": "2026-06-12T15:32:27.000Z",
+      "baseline": "4d",
+      "meta": "♥ 2",
+      "href": "https://x.com/whotanish/status/2065457207752417365"
+    },
+    {
+      "id": "act-2065383057750954115",
+      "type": "post",
+      "builderId": "aashwin",
+      "text": "yoo bangalore\ni am inside you\ncoming to the EF hack\nwho all are here? lets meet up 😈",
+      "createdISO": "2026-06-12T10:37:48.000Z",
+      "baseline": "4d",
+      "meta": "♥ 9",
+      "href": "https://x.com/aashwindev/status/2065383057750954115"
+    },
+    {
+      "id": "act-2065333832233230618",
+      "type": "post",
+      "builderId": "aashwin",
+      "text": "talk about legroom\nbyebye gurgaon delhi",
+      "createdISO": "2026-06-12T07:22:12.000Z",
+      "baseline": "4d",
+      "meta": "♥ 5",
+      "href": "https://x.com/aashwindev/status/2065333832233230618"
+    },
+    {
+      "id": "act-2065123761779794232",
+      "type": "post",
+      "builderId": "haard",
+      "text": "hardware guys\npoint be to the best pcb designing tutorials",
+      "createdISO": "2026-06-11T17:27:27.000Z",
+      "baseline": "5d",
+      "href": "https://x.com/solanki_haard/status/2065123761779794232"
+    },
+    {
+      "id": "act-2065049617549705694",
+      "type": "post",
+      "builderId": "harshal",
+      "text": "thanks to the frontier labs, the Chinese, whom the world once considered the \"bad guys,\" are now being seen as saviors. If you're a serio…",
+      "createdISO": "2026-06-11T12:32:50.000Z",
+      "baseline": "5d",
+      "meta": "♥ 3",
+      "href": "https://x.com/HarshalsinghCN/status/2065049617549705694"
+    },
+    {
+      "id": "act-2065048892614553880",
+      "type": "post",
+      "builderId": "harshal",
+      "text": "trying survive without getting locked into frontier models.",
+      "createdISO": "2026-06-11T12:29:57.000Z",
+      "baseline": "5d",
+      "meta": "♥ 3",
+      "href": "https://x.com/HarshalsinghCN/status/2065048892614553880"
+    },
+    {
+      "id": "act-2065006502491066828",
+      "type": "post",
+      "builderId": "tanish",
+      "text": "Ai ugc & Ai seo\nIt's gonna take over :)",
+      "createdISO": "2026-06-11T09:41:30.000Z",
+      "baseline": "5d",
+      "meta": "♥ 8",
+      "href": "https://x.com/whotanish/status/2065006502491066828"
+    }
+  ]
+}

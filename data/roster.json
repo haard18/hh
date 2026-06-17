@@ -1,0 +1,147 @@
+{
+  "cohort": {
+    "name": "alpha67",
+    "edition": "bangalore",
+    "location": "bangalore, india",
+    "villa": "one villa, blr",
+    "startISO": "2026-06-16T10:00:00+05:30",
+    "demoDayISO": "2026-07-16T18:30:00+05:30",
+    "totalDays": 30,
+    "size": 16,
+    "org": "inventnoveltyHQ",
+    "xUrl": "https://x.com/inventnoveltyHQ",
+    "applyUrl": "https://x.com/inventnoveltyHQ"
+  },
+  "builders": [
+    {
+      "id": "haard",
+      "name": "haard solanki",
+      "handle": "solanki_haard",
+      "role": "founder",
+      "project": "heyvena",
+      "projectUrl": "https://heyvena.com",
+      "blurb": "building heyvena from the villa, with dishita",
+      "accent": "red"
+    },
+    {
+      "id": "dishita",
+      "name": "dishita bhasin",
+      "handle": "dishitarocks",
+      "role": "founder",
+      "project": "heyvena",
+      "projectUrl": "https://heyvena.com",
+      "blurb": "co-building heyvena, just back from sf",
+      "accent": "ink"
+    },
+    {
+      "id": "aashwin",
+      "name": "aashwin dev",
+      "handle": "aashwindev",
+      "role": "founder",
+      "project": "cortex",
+      "projectUrl": "https://makecortex.com",
+      "blurb": "personal intelligence infrastructure that clones how you think",
+      "accent": "red"
+    },
+    {
+      "id": "karthik",
+      "name": "karthik nagapuri",
+      "handle": "KarthikNagpuri",
+      "role": "founder",
+      "project": "wearsynapse",
+      "projectUrl": "https://wearsynapse.com",
+      "blurb": "wearable ai pendant that captures and remembers your conversations",
+      "accent": "ink"
+    },
+    {
+      "id": "harshal",
+      "name": "harshal singh",
+      "handle": "HarshalsinghCN",
+      "role": "ml research",
+      "project": "hinglish tts",
+      "projectUrl": null,
+      "blurb": "synthetic-data pipelines, out to beat the hinglish tts models",
+      "accent": "red"
+    },
+    {
+      "id": "yug",
+      "name": "yug gupta",
+      "handle": "syuggupta",
+      "role": "founder",
+      "project": "theta labs",
+      "projectUrl": null,
+      "blurb": "building theta labs",
+      "accent": "ink"
+    },
+    {
+      "id": "rudra",
+      "name": "rudra pratap",
+      "handle": "0xrudrapratap",
+      "role": "security",
+      "project": "audit tooling",
+      "projectUrl": null,
+      "blurb": "smart-contract security, now at certik — building faster audit tooling",
+      "accent": "red"
+    },
+    {
+      "id": "tanish",
+      "name": "tanish",
+      "handle": "whotanish",
+      "role": "founder",
+      "project": "ai ugc",
+      "projectUrl": null,
+      "blurb": "ai ugc + ai seo, shipping something new",
+      "accent": "ink"
+    },
+    {
+      "id": "abrar",
+      "name": "abrar",
+      "handle": "abrarStx",
+      "role": "security",
+      "project": "security research",
+      "projectUrl": null,
+      "blurb": "security researcher, bug bounties and breaking things",
+      "accent": "red"
+    },
+    {
+      "id": "kunal",
+      "name": "kunal",
+      "handle": "0xiamkunal9",
+      "role": "builder",
+      "project": "ai + security",
+      "projectUrl": null,
+      "blurb": "building at the intersection of ai and security",
+      "accent": "ink"
+    },
+    {
+      "id": "aarjan",
+      "name": "aarjan chauddhary",
+      "handle": "ArjanChaudharyy",
+      "role": "founder",
+      "project": "kroda",
+      "projectUrl": null,
+      "blurb": "building kroda",
+      "accent": "red"
+    },
+    {
+      "id": "het",
+      "name": "het mehta",
+      "handle": "hetmehtaa",
+      "role": "builder",
+      "project": "stealth",
+      "projectUrl": null,
+      "blurb": "heads-down on something new, building in public",
+      "accent": "ink"
+    },
+    {
+      "id": "pranav",
+      "name": "pranav h",
+      "handle": "prnvvh",
+      "role": "student researcher",
+      "project": "ai reliability",
+      "projectUrl": null,
+      "blurb": "ai reliability infrastructure @ svmp systems · ml research",
+      "accent": "red"
+    }
+  ]
+}
